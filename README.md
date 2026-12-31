@@ -35,17 +35,22 @@ Each measure gets 1 to 5 points. The points are multiplied by their weights and 
 
 ## Key findings
 
-- **Cholamandalam** has the highest score in Mar 2026 (3.05, High), mainly because of its debt, although it is rated AA+.
+- **Cholamandalam** scores highest in this model for Mar 2026 (3.05), mainly because of its debt to equity ratio. It is rated AA+ by the rating agency.
 - **PNB Housing** improved from 2.55 to 1.45 between Mar 2023 and Mar 2026 as its bad loans fell.
-- **The model tracked DHFL's collapse.** Its score rose from 2.75 to 4.30 to 5.00 between Mar 2018 and Mar 2020.
-- **The model missed Sammaan Capital's downgrade.** It scored 1.75 (Low) in Mar 2019, before its rating was cut to AA in Mar 2020.
+- **The model tracked DHFL's collapse.** Its score rose from 2.75 to 3.70 to 5.00 between Mar 2018 and Mar 2020.
+- **The model missed Sammaan Capital's downgrade.** It scored 1.75 (Low) in Mar 2019, before its rating was cut to AA by Mar 2020.
 
 ## Limits
 
 - The point ranges and weights are my judgement, not an official standard.
 - Liquidity is not included, although it mattered in DHFL's collapse.
 - DHFL and Sammaan Capital use 2018 to 2021 data, so they are kept out of the current ranking.
-- This project is for learning only. It is not investment advice.
+
+## Disclaimer
+
+This is a student project, solely for educational purposes. The scores are the output of a simple model based on my own judgement and publicly available data, and may contain errors. They are not official credit ratings, investment advice, or a statement about any company's actual financial health.
+
+This project is not affiliated with or endorsed by any company or rating agency named here. If you spot an error, please open an issue and I will check it.
 
 ## Data
 

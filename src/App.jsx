@@ -35,7 +35,7 @@ function Overview({ year, setYear, open, tip }) {
   const avg = a => f2(a.reduce((t, r) => t + r.s, 0) / a.length)
   const cards = [...['High', 'Moderate', 'Low'].map(l => [`${l} risk`, count(list, l), before && count(prev, l), l]), ['Average score', avg(list), before && avg(prev), 'Avg']]
   return <>
-    <div className="head"><div><h1>{list[0].c} carries the highest risk score</h1><p>Eight lenders in {year}, scored from 1 (safe) to 5 (risky)</p></div><Seg items={YEARS} value={year} onChange={setYear} label="Choose a year" /></div>
+    <div className="head"><div><h1>{list[0].c} scores highest in this model</h1><p>Eight lenders in {year}, scored from 1 (safe) to 5 (risky)</p></div><Seg items={YEARS} value={year} onChange={setYear} label="Choose a year" /></div>
     <div className="kpis">{cards.map(([n, v, p, c]) => <div key={n} className={`glass kpi ${c}`}><span>{n}</span><b>{v}</b><small>{before ? `${before}: ${p}` : 'First year of data'}</small></div>)}</div>
     <div className="two">
       <section className="glass">
@@ -139,7 +139,8 @@ const Method = () => <>
     <li>The point ranges and weights are chosen by judgement, not an official standard.</li>
     <li>Liquidity is not included, although it mattered in DHFL’s collapse.</li>
     <li>DHFL and Sammaan Capital use 2018 to 2021 data, so they are kept out of the current ranking.</li>
-    <li>Data comes from Screener.in, annual reports, company results and rating agency reports. For learning only, not investment advice.</li></ul></section>
+    <li>Data comes from Screener.in, annual reports, company results and rating agency reports. For learning only, not investment advice.</li>
+    <li>This project is not affiliated with or endorsed by any company or rating agency named here. To report an error, open an issue on the project’s GitHub page.</li></ul></section>
 </>
 
 export default function App() {
@@ -158,6 +159,7 @@ export default function App() {
       {view === 'lender' && <Lender key={name} {...{ name, setName, tip }} test={() => go('lab')} />}
       {view === 'lab' && <Lab {...{ name, setName }} />}
       {view === 'method' && <Method />}
+      <footer className="note"><b>Disclaimer:</b> Student project, solely for educational purposes. The scores are the output of a simple model based on the author’s judgement. They are not official credit ratings, investment advice or a statement about any company’s actual financial health, and may contain errors.</footer>
     </main>
     {t && <div className="tip" style={{ left: Math.max(8, Math.min(t.x + 14, innerWidth - 270)), top: t.y > innerHeight - 130 ? t.y - 100 : t.y + 18 }}>{t.text}</div>}
   </div>
