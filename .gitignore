@@ -1,0 +1,8 @@
+node_modules
+dist
+.vercel
+.env*
+
+# Private working notes
+CLAUDE.md
+.claude
